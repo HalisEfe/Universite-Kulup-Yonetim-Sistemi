@@ -9,16 +9,21 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "js-cookie": "^3.0.5",
     "next": "16.0.10",
     "react": "19.2.1",
     "react-dom": "19.2.1"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/js-cookie": "^3.0.6",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.0.10",
+    "ts-node": "^10.9.2",
     "typescript": "^5"
   }
 }
